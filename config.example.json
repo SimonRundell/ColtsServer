@@ -1,0 +1,17 @@
+{
+  "database": {
+    "host": "localhost",
+    "port": 3306,
+    "user": "your_mysql_username",
+    "password": "your_mysql_password",
+    "database": "your_database_name",
+    "connectionLimit": 10
+  },
+  "jwt": {
+    "secret": "your-secret-key-change-this-in-production",
+    "expiresIn": "24h"
+  },
+  "server": {
+    "port": 3000
+  }
+}
